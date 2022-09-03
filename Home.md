@@ -85,7 +85,7 @@ This is a simple application which uses ScreenCapture mentioned in the libraries
 </p>
 
 ### Tips
-* make sure your window that you plan to capture is not minimized before clicking **Capture**
+* make sure that the window that you plan to capture is not minimized before clicking **Capture**
 * current setup is set and looking for league of legends window but it can be easily changed in code
 * all shown pictures can be saved for personal testing with the first shown application
 
