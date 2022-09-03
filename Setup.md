@@ -126,7 +126,7 @@ With the introduction of auto generated summoner code for Riot Games account whi
 
 ***
 
-## Steps
+### Steps
  1. GOTO -> this [page](https://eune.op.gg)
  2. SETT -> region you play in
  3. TYPE -> your summoner name
