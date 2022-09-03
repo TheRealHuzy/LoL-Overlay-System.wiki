@@ -27,7 +27,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 ***
 
 The debug version contains IronOcr for character recognition which cannot be used outside of Visual Studio Environment.
-If you know how to use raw Tesseract or any other C# OCR please contact me so I can push these features up from debug.
+If you know how to use raw Tesseract or any other C# OCR please contact me so I can push these features up from debug. (huzjakivan.cro@gmail.com)
 
 ### Debug only features
 * automated summoner name character recognition in setup and options
