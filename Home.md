@@ -23,6 +23,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 * automated closing when League Client is closed
 * easy exit and restart from system tray or overlay itself
 * customizable number and chest picture assets
+* manual overlay pause and resume
 
 ***
 
