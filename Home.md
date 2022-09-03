@@ -65,7 +65,7 @@ This application was not build on a single run from start to finish, rather ther
 ***
 
 ## CMSApp
-Application is very useful because it allows testing of various inputs and understanding of how the OpenCV works. Upon clicking the show similarity button it shows some percentages which I called Certainty and Similarity. The measurement that was used in project is Certainty which is more reliable for comparing images that are not the same image cropped.
+Application is very useful because it allows testing of various inputs and understanding of how the OpenCV works. Upon clicking the show similarity button it shows some percentages which I called Certainty and Similarity. The measurement that was used in project is Certainty which is more reliable for comparing images that are not the original and cropped image.
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture02.PNG" />
 </p>
