@@ -8,6 +8,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 </p>
 
 This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/tree/main/LOS%20download).
+
 If you need any help with setting this up there is a [setup page](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Setup) for additional information and setup steps.
 
 
