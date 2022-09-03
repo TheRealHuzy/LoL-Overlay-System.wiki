@@ -72,8 +72,9 @@ Application is very useful because it allows testing of various inputs and under
 ### Tips
 * first image must always be larger then then the second because the second image is being searched in the first one
 * you can setup only one of the **Find Match** buttons to the folder where you have your picture set, I used more of them because it sped up the testing
-* button **Show Similarity** will compare two selected images and show all the stats, this button sets only Certainty
-* pressing **Show Similarity** again will display a red rectangle which will highlight the area where the second selected image is found in the first one
+* button **Find Match** will only show certainty stats
+* button **Show Similarity** will compare two selected images and show all the stats if available
+* pressing **Show Similarity** the second time will display a red rectangle which will highlight the area where the second selected image is found in the first one
 
 ***
 
