@@ -47,6 +47,7 @@ the application will ask for another API key when the current one becomes invali
 flash until the League Client data is loaded can happened, can be avoided with OCR working
 * works fully on ARAM game mode for which it was developed, for other game modes, data for selected heroes is displayed while those
 in the middle scroll section do not have permanent positions leading to their data not being shown until they are selected
+* application uses Windows API so it will not work on other operating systems
 
 ***
 
