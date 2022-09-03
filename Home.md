@@ -7,6 +7,9 @@ This application, as the name suggest, works like an overlay for Client of a pop
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture01.png" />
 </p>
 
+This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/tree/main/LOS%20download).
+If you need any help with setting this up there is a [setup page](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Setup) for additional information and setup steps.
+
 
 ***
 
@@ -60,7 +63,7 @@ Author: [James Crowley](https://www.developerfusion.com/profile/james%20crowley/
 * loading screen - no trace of it online, I do not own it
 
 ### Additional info
-This application was not build on a single run from start to finish, rather there are 6 other applications that were build for testing various aspects of this application's features. The applications were build to test Riot API, capturing the screen, web requesting and rescaling images for comparison, image comparison, functioning overlay and approximated location points generation for various resolutions. Of those applications two have a potential to be useful outside of this project. They can be found in DevelopmentApps folder.
+This application was not build on a single run from start to finish, rather there are 6 other applications that were build for testing various aspects of this application's features. The applications were build to test Riot API, capturing the screen, web requesting and rescaling images for comparison, image comparison, functioning overlay and approximated location points generation for various resolutions. Of those applications two have a potential to be useful outside of this project. They can be found in [DevelopmentApps](https://github.com/TheRealHuzy/LoL-Overlay-System/tree/main/DevelopmentApps) folder.
 
 ***
 
