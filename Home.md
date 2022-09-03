@@ -82,6 +82,7 @@ This is a simple application which uses ScreenCapture mentioned in the libraries
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicure03.png" />
 </p>
+
 ### Tips
 * make sure your window that you plan to capture is not minimized before clicking **Capture**
 * current setup is set and looking for league of legends window but it can be easily changed in code
