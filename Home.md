@@ -20,7 +20,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 * easy setup which requires only Summoner Name (Player Display Name) and Riot API key
 * fast data swapping for entered Summoner Names
 * automated starting of League Client
-* automated closing when League Client is closed
+* automated Application closing when League Client is closed
 * easy exit and restart from system tray or overlay itself
 * customizable number and chest picture assets
 * manual overlay pause and resume
