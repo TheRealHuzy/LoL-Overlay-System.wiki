@@ -14,7 +14,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 ### Features
 * displaying champion level for all champions in champion select screen
 * displaying available chest for all champions in champion select screen
-* automated data update if there was a new game version
+* automated data update upon new game version
 * adaptive resolution change
 * automated pause and overlay hiding when League Client is not the focused window
 * easy setup which requires only Summoner Name (Player Display Name) and Riot API key
