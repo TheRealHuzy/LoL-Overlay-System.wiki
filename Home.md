@@ -11,7 +11,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
 ***
 
 
-### Features:
+### Features
 * displaying champion level for all champions in champion select screen
 * displaying available chest for all champions in champion select screen
 * automated data update if there was a new game version
@@ -29,11 +29,11 @@ This application, as the name suggest, works like an overlay for Client of a pop
 The debug version contains IronOcr for character recognition which cannot be used outside of Visual Studio Environment.
 If you know how to use raw Tesseract or any other C# OCR please contact me so I can push these features up from debug.
 
-### Debug only features:
+### Debug only features
 * automated summoner name character recognition in setup and options
 * automated stand by overlay mode when League Client is not in champion select
 
-### Limitations:
+### Limitations
 * adaptive resolution change works up till resolution 1600x900 (the largest available for 1920x1080 displays)  
 there is no way for me to test the application beyond this resolution
 * Riot API key for developers which everyone can get is valid for only 24 hours  
@@ -45,7 +45,7 @@ in the middle scroll section do not have permanent positions leading to their da
 
 ***
 
-### Libraries:
+### Libraries
 * Emgu.CV - image recognition >> cross platform .Net wrapper to the OpenCV image processing library
 * Emgu.CV.Bitmap  - turning Bitmap to Emgu Image - extention to convert Bitmap to and from Emgu objects
 * RiotSharp - calling Riot API >> C# wrapper for the Riot Games API 
@@ -53,7 +53,7 @@ in the middle scroll section do not have permanent positions leading to their da
 * Class ScreenCapture - capturing images on active window >> class can be found [here](https://www.developerfusion.com/code/4630/capture-a-screen-shot/)  
 Author: [James Crowley](https://www.developerfusion.com/profile/james%20crowley/)
 
-### Assets:
+### Assets
 * [number images](https://www.clipartmax.com/middle/m2i8G6Z5A0m2Z5A0_numbers-font-tattoo-design-cool-number-fonts/)
 * [chest image](https://www.flaticon.com/free-icon/treasure_1007303?term=chest&page=1&position=32&page=1&position=32&related_id=1007303&origin=tag)
 * loading screen - no trace of it online, I do not own it
@@ -69,7 +69,7 @@ Application is very useful because it allows testing of various inputs and under
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture02.PNG" />
 </p>
 
-### Tips:
+### Tips
 * first image must always be larger then then the second because the second image is being searched in the first one
 * you can setup only one of the **Find Match** buttons to the folder where you have your picture set, I used more of the because it sped up the testing
 * button **Show Similarity** will compare two selected images and show all the stats, this button sets only Certainty
@@ -82,7 +82,7 @@ This is a simple application which uses ScreenCapture mentioned in the libraries
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicure03.png" />
 </p>
-### Tips:
+### Tips
 * make sure your window that you plan to capture is not minimized before clicking **Capture**
 * current setup is set and looking for league of legends window but it can be easily changed in code
 * all shown pictures can be saved for personal testing with the first shown application
