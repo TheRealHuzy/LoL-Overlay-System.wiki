@@ -80,10 +80,26 @@ Application is very useful because it allows testing of various inputs and under
 ## CCWApp
 This is a simple application which uses ScreenCapture mentioned in the libraries section to capture the active window and then crop that picture into defined pieces. Application was used for collecting data for comparison since that same data would be later used in the final application. The main League of Legends game mode for which this application was developed is ARAM (All Random All Mid) which needs 15 positions. You can see that after the first bottom picture all of them have black bars at the bottom which was later corrected since one of the uses of this app in development was to test the cutting positions.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicure03.png" />
+  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture03.png" />
 </p>
 
 ### Tips
 * make sure your window that you plan to capture is not minimized before clicking **Capture**
 * current setup is set and looking for league of legends window but it can be easily changed in code
 * all shown pictures can be saved for personal testing with the first shown application
+
+***
+
+### Additional pictures
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture06.png" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture04.png" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture05.png" />
+</p>
