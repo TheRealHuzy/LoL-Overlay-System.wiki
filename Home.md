@@ -92,7 +92,7 @@ This is a simple application which uses ScreenCapture mentioned in the libraries
 
 ***
 
-### Additional pictures
+### Additional images
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture06.png" />
