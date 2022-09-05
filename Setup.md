@@ -99,8 +99,8 @@ With the introduction of auto generated summoner code for Riot Games account whi
 ***
 
 ### Disclaimer
-* your summoner name in this guide is related to the summoner name for which you can confirm the correct results from riot API
-* new name in this document is related to your summoner name that riot API is not returning correctly
+* your summoner name in this guide is related to the summoner name for which you can confirm the correct results from Riot API
+* new name in this guide is related to your summoner name that riot API is not returning correctly
 
 * each step contains a 4 letter title of the current action followed by additional information or description
 * if some of the titles are not obvious, here is a description of titles representing the following actions:  
