@@ -7,7 +7,7 @@ This application, as the name suggest, works like an overlay for Client of a pop
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture01.png" />
 </p>
 
-This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/blob/main/LOS%20download/LoL%20Overlay%20System.rar).
+This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/blob/main/LOS%20download/LoL%20Overlay%20System.zip).
 
 If you need any help with setting this up there is a [setup page](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Setup) for additional information and setup steps.
 
