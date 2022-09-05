@@ -10,7 +10,7 @@ The length of the setup process depends on the prerequisites that you do or do n
 * [5] valid Riot API Key
 
 ### Steps
-* download the compressed file from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/blob/main/LOS%20download/LoL%20Overlay%20System.rar)
+* download the compressed file from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/blob/main/LOS%20download/LoL%20Overlay%20System.zip)
 * extracted the file in desired location
 * run the LOS.exe file (black-blue icon with white circle)
 * enter League Client location if you wish that League Client is started with LOS Application
