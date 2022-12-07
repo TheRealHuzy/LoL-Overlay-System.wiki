@@ -5,5 +5,8 @@ As of LoL version 12.23.1 champion icons on the side are overlaid by the champio
 It is not impossible to make a workaround but it does require a decent amount of attention. As long as I can find or generate the swap indicator overlay picture and then test it a lot in different offsets, different percentages of opacity and different scale, I can make it work. In my use of OpenCV and its image comparison I find it very fragile with a lot of false positives if the pictures are not near perfect in similarity. Having said that I am sorry for this inconvenience.
 
 Here you can see the before and after the version 12.23.1 picture of the LOS application in function.
-![Picture Before](https://user-images.githubusercontent.com/97812292/206128782-e3e74991-dd97-474d-b2a6-079d3b5e184c.PNG)
-![Picture After](https://user-images.githubusercontent.com/97812292/206128799-2194c4e5-92b0-48f4-b9ee-6d7cfb948588.PNG)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/97812292/206128782-e3e74991-dd97-474d-b2a6-079d3b5e184c.PNG" />
+  <img src="https://user-images.githubusercontent.com/97812292/206128799-2194c4e5-92b0-48f4-b9ee-6d7cfb948588.PNG" />
+</p>
+![Picture After]()
