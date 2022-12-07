@@ -1,4 +1,4 @@
-### Project description:
+### Additional information:
 
 As of LoL version 12.23.1 champion icons on the side are overlaid by the champion swap indicator which was previously present as a button on the bottom right of the champion picture. LOS application has no direct communication with LoL Client and bases its display features on raw LoL Client window capture information which has now been smeared with swap indicator. This complicates thigs a lot since there is no constant player position in champion select and for the images overlaid by the swap indicator there has to be a completely different set of images to compare to in order to find the right information to display.
 
