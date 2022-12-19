@@ -2,16 +2,13 @@
 
 ### Project description:
 
-This application, as the name suggest, works like an overlay for Client of a popular game League of Legends. Before each round of a game, all players must enter an avatar or hero selection screen called Champion Select. Players collect certain points for playing each hero which is represented by Champion Level. Players can also get rewards if the reward is available on a certain hero. That information is not natively displayed in League Client and leaves players to remember or write that information down. This application solves those problems by displaying the requested data on top of League Client. League Client with overlay system is shown in the picture below. White numbers and chest icons are the result of this application.
-
-#### ! Important Disclaimer !
-As of LoL version 12.23.1 which was released on 7.12.2022. champions on the side besides a player's one no longer display stats if you can swap champions with the other player. See details [here](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Disclaimer-description). I will try to find a workaround and release an update when I find some time for it. If the chest display feature was your main use case of this application, you no longer need it because LoL Client itself now displays that information. You can find details about it [here](https://www.youtube.com/watch?v=SEHW3GWkHoc).
+This application, as the name suggest, works like an overlay for Client of a popular game League of Legends. Before each round of a game, all players must enter an avatar or hero selection screen called Champion Select. Players collect certain points for playing each hero which is represented by Champion Level. Players can also get rewards if the reward is available on a certain hero. That information was not natively displayed in League Client up until version 12.23.1 and left players to remember or write that information down. This application solved those problems by displaying the requested data on top of League Client. League Client with overlay system is shown in the picture below. Numbers and chest icons near the champion icons are the result of this application. In addition to reward availability this application shows the hero mastery level and progression in that level. (Images are from the last version and will be updated shortly)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture01.png" />
 </p>
 
-This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/blob/main/LOS%20download/LoL%20Overlay%20System.zip).
+This application can be download from [here](https://github.com/TheRealHuzy/LoL-Overlay-System/releases/download/v2.0.0/LoL.Overlay.System.v2.zip).
 
 If you need any help with setting this up there is a [setup page](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Setup) for additional information and setup steps.
 
@@ -20,15 +17,15 @@ If you need any help with setting this up there is a [setup page](https://github
 
 
 ### Features
-* displaying champion level for all champions in champion select screen
-* displaying available chest for all champions in champion select screen
+* displaying champion level, level progression and available chest information for all champions in champion select screen
+* enabling/disabling each separate display feature as per users need
 * automated data update upon new game version
 * adaptive resolution change
-* automated pause and overlay hiding when League Client is not the focused window
-* easy setup which requires only Summoner Name (Player Display Name) and Riot API key
-* fast data swapping for entered Summoner Names
+* automated pause and overlay hiding when League Client is not the active window
 * automated starting of League Client
 * automated Application closing when League Client is closed
+* easy setup which requires only Summoner Name (Player Display Name) and Riot API key
+* fast data swapping for entered Summoner Names
 * easy exit and restart from system tray or overlay itself
 * customizable number and chest picture assets
 * manual overlay pause and resume
