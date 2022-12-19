@@ -12,6 +12,8 @@ This application can be download from [here](https://github.com/TheRealHuzy/LoL-
 
 If you need any help with setting this up there is a [setup page](https://github.com/TheRealHuzy/LoL-Overlay-System/wiki/Setup) for additional information and setup steps.
 
+If you want to update from version 1 you can follow the guide steps described [here](https://github.com/TheRealHuzy/LoL-Overlay-System/releases/tag/v2.0.0) at the end titled Manual update.
+
 
 ***
 
