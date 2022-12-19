@@ -72,7 +72,29 @@ This application was not build on a single run from start to finish, rather ther
 
 ***
 
-## CMSApp
+## (MergeImageApp) Merge Image Application
+This application is the result of the LoL Client version 12.23.1 which introduced new problems to the way the LOS application was designed to handle image recognition. Arrows overlaying champion image displayed the presence of availability for changing the champion with the other player. Before said update the swap indicator was on the bottom right side of the champion image and did not interfere with the champion recognition.
+
+I would admit that I went a little overboard with this application in what was really needed for me to update the LOS application but any further similar problems that LoL Client may introduce will be fixed much faster. The main use of this application is that it overlays two images and the user can adjust the position, scale and location of the second image with no quality loss besides the obvious resolution change.
+
+If you ever used Photoshop, you know that scaling the image down and then back up will result in loss of quality. That is not the case with this little application which always uses the reference to the originally imported image and adjusts other parameters accordingly. This is not a brag, just a lift in worry department if you happen to have experience in this kind of software.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture07.PNG" />
+</p>
+
+### Tips
+* importing another second image while retain all the applied options
+* information panel in the middle displays all information regarding the second picture including size deviation, x and y position change and opacity
+* beware that the opacity information treats the imported opacity as 100% so if the imported image has some level of opacity, that will be treated as 100%
+* retain scale offset checkbox is an option which will treat the import of another second picture to either remain the same relative size or same relative position
+* allow quality loss checkbox is an option which will allow or disallow scaling beyond the original image resolution
+* set default buttons are there to set a predefined values to the second image, the current state cannot be saved as a preset but it is easily changed in the code
+* save buttons are more problem specific where I would import all images from certain folder, overlay the first image with second and its options and then save it to another file, this can also be changed in the code easily
+* the most simple "Save" button would probably be the most of use to any other user since it only saves the current image displayed on the right
+
+***
+
+## (CMSApp) Certainty Measure System Application
 Application is very useful because it allows testing of various inputs and understanding of how the OpenCV works. Upon clicking the show similarity button it shows some percentages which I called Certainty and Similarity. The measurement that was used in project is Certainty which is more reliable for comparing images that are not the original and cropped image.
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture02.PNG" />
@@ -87,7 +109,7 @@ Application is very useful because it allows testing of various inputs and under
 
 ***
 
-## CCWApp
+## (CCW) Capture Current Window Application
 This is a simple application which uses ScreenCapture mentioned in the libraries section to capture the active window and then crop that picture into defined pieces. Application was used for collecting data for comparison since that same data would be later used in the final application. The main League of Legends game mode for which this application was developed is ARAM (All Random All Mid) which needs 15 positions. You can see that after the first bottom picture all of them have black bars at the bottom which was later corrected since one of the uses of this app in development was to test the cutting positions.
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheRealHuzy/LoL-Overlay-System/main/Images/OverlayPicture03.png" />
@@ -96,7 +118,7 @@ This is a simple application which uses ScreenCapture mentioned in the libraries
 ### Tips
 * make sure that the window that you plan to capture is not minimized before clicking **Capture**
 * current setup is set and looking for league of legends window but it can be easily changed in code
-* all shown pictures can be saved for personal testing with the first shown application
+* all shown pictures can be saved for personal testing with the second shown application
 
 ***
 
