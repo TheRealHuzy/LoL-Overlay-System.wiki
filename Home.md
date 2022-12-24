@@ -85,7 +85,7 @@ If you ever used Photoshop, you know that scaling the image down and then back u
 </p>
 
 ### Tips
-* importing another second image while retain all the applied options
+* importing another second image will retain all the applied options
 * information panel in the middle displays all information regarding the second picture including size deviation, x and y position change and opacity
 * beware that the opacity information treats the imported opacity as 100% so if the imported image has some level of opacity, that will be treated as 100%
 * retain scale offset checkbox is an option which will treat the import of another second picture to either remain the same relative size or same relative position
